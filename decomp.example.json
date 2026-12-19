@@ -1,0 +1,15 @@
+{
+  "binaries": {"game": "Original/game.exe"},
+  "folders": {"ui": "game", "render": "game"},
+  "source": "Src",
+  "results": "Results",
+  "notes": "Notes",
+  "decompiled": "decompiled",
+  "object_pattern": "{folder}.{stem}.obj",
+  "map_pattern": "Notes/{binary}.map",
+  "ghidra_pattern": "decompiled/{file}.c",
+  "attempt_budget": 2,
+  "function_count": 5000,
+  "protected": ["build.bat"],
+  "build": {"command": "build.bat"}
+}

@@ -316,7 +316,7 @@ def run_tool_request(p):
     except OSError: pass
 
 
-PREREAD_OPTS = {"--top", "--folder", "--max-size", "--min-size", "--va", "--evidence", "--force"}
+PREREAD_OPTS = {"--top", "--binary", "--folder", "--max-size", "--min-size", "--va", "--evidence", "--force"}
 
 
 def run_preread_request(p):
